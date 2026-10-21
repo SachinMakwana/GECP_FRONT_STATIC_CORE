@@ -55,6 +55,16 @@
         "ActionName": "",
         "isshow": true,
         "isNew": true
+      },
+      {
+        "ID": 4,
+        "Title": "Open application for visiting faculty in English for odd sem of AY 2026-27 in connection to the advertisement dated 30-06-2026.",
+        "IsFile": true,
+        "FileLink": "~/DataFiles/Documents/Infobook/Epaper_recuritment.jpeg",
+        "ControllerName": "",
+        "ActionName": "",
+        "isshow": true,
+        "isNew": false
       }
       //,
       //{
