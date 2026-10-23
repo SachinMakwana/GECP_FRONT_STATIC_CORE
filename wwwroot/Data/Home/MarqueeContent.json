@@ -59,12 +59,13 @@
       {
         "ID": 4,
         "Title": "Open application for visiting faculty in English for odd sem of AY 2026-27 in connection to the advertisement dated 30-06-2026.",
-        "IsFile": true,
+        "IsFile": false,
         "FileLink": "~/DataFiles/Documents/Infobook/Epaper_recuritment.jpeg",
-        "ControllerName": "",
-        "ActionName": "",
+        "ControllerName": "Documents",
+        "ActionName": "Index",
         "isshow": true,
-        "isNew": false
+        "isNew": true,
+        "dynamicID": 17
       }
       //,
       //{
