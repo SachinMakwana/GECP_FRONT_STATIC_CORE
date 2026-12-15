@@ -13,8 +13,8 @@
     "isShow": true
   },
   {
-    "ID": 18,
-    "Image": "/images/Home/NPTEL.png",
+    "ID": 20,
+    "Image": "/images/Home/SFIC_2nd.jpeg",
     "H3_text": "",
     "H4_text": "",
     "H5_text": "",
@@ -24,21 +24,45 @@
     "Anchor2_Link": null,
     "isShow": true
   },
-    {
-        "ID": 17,
-        "Image": "/images/Home/NBABanner1.png",
-        "H3_text": "",
-        "H4_text": "",
-        "H5_text": "",
-        "Anchor1_text": "",
-        "Anchor1_Link": "",
-        "Anchor2_text": "",
-        "Anchor2_Link": null,
-        "isShow": true,
-        "BottomDescription": "The Mechanical Department has been accredited by the NBA for a period of three years, from 01/01/2026 to 31/12/2028.",
-        "CaptionBgColor": "#5076bb",
-        "CaptionTextColor": "#FFF"
-    },
+  {
+    "ID": 19,
+    "Image": "/images/Home/SFIC_appreciation.jpeg",
+    "H3_text": "",
+    "H4_text": "",
+    "H5_text": "",
+    "Anchor1_text": "",
+    "Anchor1_Link": "",
+    "Anchor2_text": "",
+    "Anchor2_Link": null,
+    "isShow": true
+  },
+  {
+    "ID": 18,
+    "Image": "/images/Home/NPTEL.png",
+    "H3_text": "",
+    "H4_text": "",
+    "H5_text": "",
+    "Anchor1_text": "",
+    "Anchor1_Link": "",
+    "Anchor2_text": "",
+    "Anchor2_Link": null,
+    "isShow": false
+  },
+  {
+    "ID": 17,
+    "Image": "/images/Home/NBABanner1.png",
+    "H3_text": "",
+    "H4_text": "",
+    "H5_text": "",
+    "Anchor1_text": "",
+    "Anchor1_Link": "",
+    "Anchor2_text": "",
+    "Anchor2_Link": null,
+    "isShow": true,
+    "BottomDescription": "The Mechanical Department has been accredited by the NBA for a period of three years, from 01/01/2026 to 31/12/2028.",
+    "CaptionBgColor": "#5076bb",
+    "CaptionTextColor": "#FFF"
+  },
   {
     "ID": 16,
     "Image": "/images/Home/Concrete Catalyst (1).png",
@@ -182,7 +206,7 @@
     "Anchor1_Link": null,
     "Anchor2_text": "",
     "Anchor2_Link": null,
-    "isShow": true
+    "isShow": false
   },
   {
     "ID": 5,
@@ -194,7 +218,7 @@
     "Anchor1_Link": null,
     "Anchor2_text": "",
     "Anchor2_Link": null,
-    "isShow": true
+    "isShow": false
   },
   {
     "ID": 6,
@@ -206,6 +230,6 @@
     "Anchor1_Link": null,
     "Anchor2_text": "",
     "Anchor2_Link": null,
-    "isShow": true
+    "isShow": false
   }
 ]
