@@ -274,95 +274,95 @@
 
         ]
     },
-    {
-        "ID": 3,
-        "Title": "Electrical Engineering",
-        "TitleImage": "../../images/Title/ee_banner.jpg",
-        "TitleImageCSSClass": "ee_title",
-        "About": "The Department of Electrical Engineering was established in the year 2009. It has academic programme with intake of 60 under graduate students. The department is equipped with the latest experimental and computational facilities. It runs to cater to the ever-challenging needs of technical excellence in all areas of electrical engineering such as Power Systems, Electrical Machines, Control & Automation, Integrated Electronics & circuits and Power Electronics. The Department is dynamic and has a scholarly environment wherein students learn independently and in collaboration with others to develop a disciplined yet innovative approach to their careers as professional engineers, researchers or teachers and offers a four-year program in Electrical Engineering. It is geared up with outcome-based education imparted to the students. Students at the department are consistently provided with opportunities to upgrade their technical knowledge and develop skills that make them best employable, qualified for higher education or develop them as a strong entrepreneur.",
-        "About_Images": [ "/images/Department/Electrical/Electrical.jpg" ],
-        "showIntake": true,
-        "Intake": 60,
-        "FacultyCount": 11,
-        "AnnualPlacementCount": 8,
-        "LabWorkshop": 4,
-        "Vision": [ "To foster learning environment for electrical engineering education having high technical skills, ethical values and overall global competence." ],
-        "Mission": [ "To provide high quality graduate program in electrical engineering so that it prepares students for liflong learning to meet professional, intellectual and ethical tasks." ],
-        "HODMessage": "On behalf of our students and faculty, it is my privilege to welcome all of you to the Department of Electrical Engineering at Government Engineering College Patan. We take pride in our faculty, a team of highly capable and dedicated professionals, most of whom have academic and industrial experience and degrees from leading universities of the India. We provide ample opportunities to our faculty and students, through in -house trainings, workshops and trainings outside the college campus for further growth and development in their areas of expertise. Our primary objective to provide high quality graduate program in electrical engineering so that it prepares students for industry and managerial skills to be highly competent Electrical Engineers. Students are trained in a way that they inculcate research capabilities in different areas of Electrical Engineering to identify, comprehend and solve problems and adapt themselves in a world of constantly evolving technology. I congratulate to the team of faculty members and the students for their brilliant and original efforts. I wish all the Students and Faculty a great academic career.",
-        "HODName": "Dr. Gunvantbhai Patel",
-        "HOD_Pic": "~/images/Department/Electrical/HoD.png",
-        "Tagline": "<h1 class=\"animate fadeIn\" data-anim-type=\"fadeIn\" data-anim-delay=\"200\">“Have no fear ...<b>electrician is here. .” ...</b></h1>",
-        "PSOs": [
-            "Graduates will possess the ability to interpret the fundamental concepts of Electrical Engineering and its applications",
-            "Graduates will be able to investigate and propose effective solutions to the problems of Power System, Electrical Machines and Electronics using contemporary tools & Mathematical approach.",
-            "Graduates will possess skills and knowledge for design, operation and maintenance in the areas of Power System, Electrical machines and Electronic.",
-            "Graduates will demonstrate lifelong learning attitude and societal responsibilities with high moral and ethical values."
-        ],
-        "PEOs": [
-            "To create better learning environment to develop entrepreneurship capabilities in various areas of Electrical Engineering with superior efficiency, productivity, cost effectiveness and technological empowerment of human resource.",
-            "To inculcate research capabilities in different areas of Electrical Engineering to identify, comprehend and solve problems and adapt themselves in a world of constantly evolving technology.",
-            "To generate high standards of moral and ethical values among the graduates, this will help in transforming them as responsible citizen of the nation."
-        ],
-        "Labs": [
-            {
-                "LabID": 11,
-                "Lab_Image": "~/images/Department/Electrical/BEE_LAB.JPEG",
-                "Lab_Name": "Basics Of Electrical Engineering  Lab",
-                "Lab_Details": "To make students understand basics of Electrical Engineering A.C & D.C. Power and conduction of simple experiments "
-            },
-            {
-                "LabID": 12,
-                "Lab_Image": "~/images/Department/Electrical/ELE MC LAB - Gunvant Patel.JPEG",
-                "Lab_Name": "Electrical Machines Lab",
-                "Lab_Details": "To make students understand basics, testing, performance characteristics, speed control of various electric machines The laboratory is equipped with basic and advanced electrical machines. Major Equipments are 1-Phase and 3-Phase transformer, 1-phase and 3-phase variac, Induction machines, DC machines , Synchronous machines, lamp banks, various measuring meters, cut section of machines to demonstrate various parts of machines, various Resistive, Inductive and Capacitive load banks etc."
-            },
-            {
-                "LabID": 13,
-                "Lab_Image": "~/images/Department/Electrical/HV-Lab - Gunvant Patel.jpeg",
-                "Lab_Name": "High Voltage Engineering Laboratory",
-                "Lab_Details": "This laboratory is designed to provide platform for basic studies and to give boost to research in Insulation studies. Major Equipments are Oil testing kit, kit for measurement of dielectric strength of solid, Horn-gap arrester, Electrolytic tank, Sphere-Gap assembly, High-voltage transformer with control panel, High-Voltage rectifier etc."
-            },
-            {
-                "LabID": 14,
-                "Lab_Image": "~/images/Department/Electrical/Power System Protection Lab - Gunvant Patel.jpeg",
-                "Lab_Name": "Switchgear and Protection Laboratory",
-                "Lab_Details": "To make students familiar with the working of various switchgear equipment used for power system protection and performance of these equipments. Major Equipments are Transmission Line Simulator with Protection system, Microcontroller based Distance Relay trainer, Microcontroller based Over Current relay trainer, various Circuit breaker for demonstration."
-            },
-            {
-                "LabID": 15,
-                "Lab_Image": "~/images/Department/Electrical/Electronics Lab - Gunvant Patel (2).jpeg",
-                "Lab_Name": "Electronics Laboratory",
-                "Lab_Details": "Major Equipments are Experimental setups for power electronics Applications such as PWM Inverters, V-I Characteristics of IGBT, SCR, UJT & MOSFET trainer, A.C. voltage controllers, Cyclo-converter, Chopper controlled DC drives, Chopper trainer, Single phase dual converter, Gate/Base triggering circuit trainer, Digital Storage Scopes - 60 MHz and 200 MHz with high voltage differential probe, AC to DC regulated dual power supplies, Measurement panel includes CRO, function generator, regulated DC power supply. "
-            },
-            {
-                "LabID": 16,
-                "Lab_Image": "~/images/Department/Electrical/Electrical Measurement Lab - Gunvant Patel.jpeg",
-                "Lab_Name": "Network, Measurement and Instrumentation Lab",
-                "Lab_Details": "The Network,measurement and Instrumentation laboratory is located at L204 L block Electrical department. It is equipped with various experimental setups of bridges for measuring R,L,C, thermocouples, LVDT, Strain guage, ultrasonic distance measurement and other measuring instruments which enhances students knowledge in the field of measurement of electrical parameters."
-            },
-            {
-                "LabID": 17,
-                "Lab_Image": "~/images/Department/Electrical/Computer Lab - Gunvant Patel.jpeg",
-                "Lab_Name": "Computer Lab",
-                "Lab_Details": "To provide programming,stimulation and modelling on technical software like MATLAB,SCILAB etc on computer. The goal of a computer lab is to teach students of each semester efficiently and effectively. The computer lab is designed to perform practicals based on different software like matlab,sci lab,vlab,psim etc. The students utilize this lab for searching different e -learning materials .The students use this computer lab for finding information related to their Design engineering and final year project."
-            }
-        ],
-        "DeptAcademicCalender": [
+  {
+    "ID": 3,
+    "Title": "Electrical Engineering",
+    "TitleImage": "../../images/Title/ee_banner.jpg",
+    "TitleImageCSSClass": "ee_title",
+    "About": "The Department of Electrical Engineering was established in the year 2009. It has academic programme with intake of 60 under graduate students. The department is equipped with the latest experimental and computational facilities. It runs to cater to the ever-challenging needs of technical excellence in all areas of electrical engineering such as Power Systems, Electrical Machines, Control & Automation, Integrated Electronics & circuits and Power Electronics. The Department is dynamic and has a scholarly environment wherein students learn independently and in collaboration with others to develop a disciplined yet innovative approach to their careers as professional engineers, researchers or teachers and offers a four-year program in Electrical Engineering. It is geared up with outcome-based education imparted to the students. Students at the department are consistently provided with opportunities to upgrade their technical knowledge and develop skills that make them best employable, qualified for higher education or develop them as a strong entrepreneur.",
+    "About_Images": [ "/images/Department/Electrical/Electrical.jpg" ],
+    "showIntake": true,
+    "Intake": 60,
+    "FacultyCount": 11,
+    "AnnualPlacementCount": 8,
+    "LabWorkshop": 4,
+    "Vision": [ "To foster learning environment for electrical engineering education having high technical skills, ethical values and overall global competence." ],
+    "Mission": [ "To provide high quality graduate program in electrical engineering so that it prepares students for liflong learning to meet professional, intellectual and ethical tasks." ],
+    "HODMessage": "On behalf of our students and faculty, it is my privilege to welcome all of you to the Department of Electrical Engineering at Government Engineering College Patan. We take pride in our faculty, a team of highly capable and dedicated professionals, most of whom have academic and industrial experience and degrees from leading universities of the India. We provide ample opportunities to our faculty and students, through in -house trainings, workshops and trainings outside the college campus for further growth and development in their areas of expertise. Our primary objective to provide high quality graduate program in electrical engineering so that it prepares students for industry and managerial skills to be highly competent Electrical Engineers. Students are trained in a way that they inculcate research capabilities in different areas of Electrical Engineering to identify, comprehend and solve problems and adapt themselves in a world of constantly evolving technology. I congratulate to the team of faculty members and the students for their brilliant and original efforts. I wish all the Students and Faculty a great academic career.",
+    "HODName": "Dr. Gunvantbhai Patel",
+    "HOD_Pic": "~/images/Department/Electrical/HoD.png",
+    "Tagline": "<h1 class=\"animate fadeIn\" data-anim-type=\"fadeIn\" data-anim-delay=\"200\">“Powering Progress, Illuminating the Future –<b>Electrical Energy for a Sustainable Tomorrow!”</b> ⚡</h1>",
+    "PSOs": [
+      "Graduates will possess the ability to interpret the fundamental concepts of Electrical Engineering and its applications",
+      "Graduates will be able to investigate and propose effective solutions to the problems of Power System, Electrical Machines and Electronics using contemporary tools & Mathematical approach.",
+      "Graduates will possess skills and knowledge for design, operation and maintenance in the areas of Power System, Electrical machines and Electronic.",
+      "Graduates will demonstrate lifelong learning attitude and societal responsibilities with high moral and ethical values."
+    ],
+    "PEOs": [
+      "To create better learning environment to develop entrepreneurship capabilities in various areas of Electrical Engineering with superior efficiency, productivity, cost effectiveness and technological empowerment of human resource.",
+      "To inculcate research capabilities in different areas of Electrical Engineering to identify, comprehend and solve problems and adapt themselves in a world of constantly evolving technology.",
+      "To generate high standards of moral and ethical values among the graduates, this will help in transforming them as responsible citizen of the nation."
+    ],
+    "Labs": [
+      {
+        "LabID": 11,
+        "Lab_Image": "~/images/Department/Electrical/BEE_LAB.JPEG",
+        "Lab_Name": "Basics Of Electrical Engineering  Lab",
+        "Lab_Details": "To make students understand basics of Electrical Engineering A.C & D.C. Power and conduction of simple experiments "
+      },
+      {
+        "LabID": 12,
+        "Lab_Image": "~/images/Department/Electrical/ELE MC LAB - Gunvant Patel.JPEG",
+        "Lab_Name": "Electrical Machines Lab",
+        "Lab_Details": "To make students understand basics, testing, performance characteristics, speed control of various electric machines The laboratory is equipped with basic and advanced electrical machines. Major Equipments are 1-Phase and 3-Phase transformer, 1-phase and 3-phase variac, Induction machines, DC machines , Synchronous machines, lamp banks, various measuring meters, cut section of machines to demonstrate various parts of machines, various Resistive, Inductive and Capacitive load banks etc."
+      },
+      {
+        "LabID": 13,
+        "Lab_Image": "~/images/Department/Electrical/HV-Lab - Gunvant Patel.jpeg",
+        "Lab_Name": "High Voltage Engineering Laboratory",
+        "Lab_Details": "This laboratory is designed to provide platform for basic studies and to give boost to research in Insulation studies. Major Equipments are Oil testing kit, kit for measurement of dielectric strength of solid, Horn-gap arrester, Electrolytic tank, Sphere-Gap assembly, High-voltage transformer with control panel, High-Voltage rectifier etc."
+      },
+      {
+        "LabID": 14,
+        "Lab_Image": "~/images/Department/Electrical/Power System Protection Lab - Gunvant Patel.jpeg",
+        "Lab_Name": "Switchgear and Protection Laboratory",
+        "Lab_Details": "To make students familiar with the working of various switchgear equipment used for power system protection and performance of these equipments. Major Equipments are Transmission Line Simulator with Protection system, Microcontroller based Distance Relay trainer, Microcontroller based Over Current relay trainer, various Circuit breaker for demonstration."
+      },
+      {
+        "LabID": 15,
+        "Lab_Image": "~/images/Department/Electrical/Electronics Lab - Gunvant Patel (2).jpeg",
+        "Lab_Name": "Electronics Laboratory",
+        "Lab_Details": "Major Equipments are Experimental setups for power electronics Applications such as PWM Inverters, V-I Characteristics of IGBT, SCR, UJT & MOSFET trainer, A.C. voltage controllers, Cyclo-converter, Chopper controlled DC drives, Chopper trainer, Single phase dual converter, Gate/Base triggering circuit trainer, Digital Storage Scopes - 60 MHz and 200 MHz with high voltage differential probe, AC to DC regulated dual power supplies, Measurement panel includes CRO, function generator, regulated DC power supply. "
+      },
+      {
+        "LabID": 16,
+        "Lab_Image": "~/images/Department/Electrical/Electrical Measurement Lab - Gunvant Patel.jpeg",
+        "Lab_Name": "Network, Measurement and Instrumentation Lab",
+        "Lab_Details": "The Network,measurement and Instrumentation laboratory is located at L204 L block Electrical department. It is equipped with various experimental setups of bridges for measuring R,L,C, thermocouples, LVDT, Strain guage, ultrasonic distance measurement and other measuring instruments which enhances students knowledge in the field of measurement of electrical parameters."
+      },
+      {
+        "LabID": 17,
+        "Lab_Image": "~/images/Department/Electrical/Computer Lab - Gunvant Patel.jpeg",
+        "Lab_Name": "Computer Lab",
+        "Lab_Details": "To provide programming,stimulation and modelling on technical software like MATLAB,SCILAB etc on computer. The goal of a computer lab is to teach students of each semester efficiently and effectively. The computer lab is designed to perform practicals based on different software like matlab,sci lab,vlab,psim etc. The students utilize this lab for searching different e -learning materials .The students use this computer lab for finding information related to their Design engineering and final year project."
+      }
+    ],
+    "DeptAcademicCalender": [
 
-        ],
-        "TimeTable": [ //tender vm object
+    ],
+    "TimeTable": [ //tender vm object
 
-        ],
-        "Activities": [
+    ],
+    "Activities": [
 
-        ],
-        "NoticeBoard": [
+    ],
+    "NoticeBoard": [
 
-        ],
-        "NewsLetter": [
+    ],
+    "NewsLetter": [
 
-        ]
-    },
+    ]
+  },
     {
         "ID": 4,
         "Title": "Civil Engineering",

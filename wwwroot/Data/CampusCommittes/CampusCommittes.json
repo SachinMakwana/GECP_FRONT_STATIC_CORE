@@ -1245,10 +1245,10 @@
     "TableView": true,
 
     
-    "ShowDocument": false,
-    "NationalTaskForce": "/DataFiles/CampusCommittees/Psychology/NationalTaskForce.pdf",
+    "ShowDocument": true,
     "TabTitles": {
-      "Blogspot": "Mechanism"
+      "Blogspot": "Mechanism",
+      "Documents" :  "National Task Force"
     }
   },
     {

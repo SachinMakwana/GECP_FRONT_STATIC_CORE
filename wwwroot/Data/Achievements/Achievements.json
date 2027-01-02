@@ -43,6 +43,58 @@
     }
     */
     {
+      "ID": 2603,
+      "Title": "CSE Student Team secured 2nd Rank in the FinTech Sector at the Grand Finale of SFIC 2026.",
+      "Image": "/images/Home/SFIC_2nd.jpeg",
+      "Date": "2026/12/14",
+      "Description": "Students of Government Engineering College, Patan brought immense pride to the institute by securing 2nd Rank and a ₹1,50,000 cash prize in the Fintech Sector at the Seva First Innovation Challenge (SFIC) 2026 State-Level Grand Finale held at Mahatma Mandir, Gandhinagar. Competing against 5,000+ registered teams, Team Leader Dev Chauhan along with Mihir Mehta, Maulik Pithiya, Rutvik Kanzariya, and Milan Solanki developed a Digital Bookkeeping and Credit Linkage App for Women Self Help Groups (DDO Botad). Mentored by Prof. H. L. Chaudhary and supported by Principal Dr. B. J. Shah, CSE HOD Dr. P. A. Barot, and the SSIP Team, their innovation exemplifies GEC Patan’s spirit of excellence.",
+      "type": 0,
+      "Dept": "CSE",
+      "DeptID": 2,
+      "CommitteId": 2,
+      "Keywords": "CSE, SSIP",
+      "Year": 2026
+    },
+    {
+      "ID": 2604,
+      "Title": "CSE Student Team recieved Appreciation Prize in IT/ITeS Sector at the Grand Finale of SFIC 2026.",
+      "Image": "/images/Home/SFIC_appreciation.jpeg",
+      "Date": "2026/12/14",
+      "Description": "Government Engineering College, Patan proudly congratulates its student team on winning the Appreciation Award and a ₹50,000 cash prize in the IT/ITeS Sector at the Seva First Innovation Challenge (SFIC) 2026 State-Level Grand Finale at Mahatma Mandir, Gandhinagar. Standing out among 5,000+ registered teams and 269 finalists, Team Leader Yash Chauhan along with Prins Modi, Mahiray Makawana, and Tirth Patel created SevaBook, a smart digital solution for Employee Service Book Management (DDO Banaskantha). Guided by Faculty Mentor Prof. H. L. Chaudhary, Principal Dr. B. J. Shah, CSE HOD Dr. P. A. Barot, and the SSIP Team, their achievement reflects GEC Patan’s commitment to impactful innovation.",
+      "type": 0,
+      "Dept": "CSE",
+      "DeptID": 2,
+      "CommitteId": 2,
+      "Keywords": "CSE, SSIP",
+      "Year": 2026
+    },
+    {
+      "ID": 2606,
+      "Title": "Our NSS Volunteer Minal Paraliya was selected to represent Gujarat at the National Adventure Camp",
+      "Image": "/images/Achievements/NAC.jpeg",
+      "Date": "2026/12/10",
+      "Description": "NSS Volunteer Paraliya Minal has successfully completed the 10-Day National Adventure Camp held at Hatkoti, District Shimla, Himachal Pradesh from 1st December to 10th December",
+      "type": 0,
+      "Dept": "",
+      "DeptID": 2,
+      "CommitteId": 3,
+      "Keywords": "NSS, CSE",
+      "Year": 2026
+    },
+    {
+      "ID": 2605,
+      "Title": "Our 2 NSS Volunteers were selected to represent Gujarat at the National Integration Camp Jaipur",
+      "Image": "/images/Achievements/NIC2026.jpeg",
+      "Date": "2026/11/18",
+      "Description": "NSS Volunteers Manish Jha Mechanical 5th Sem and Sneha Ganguly, from Electrical 5th Sem represented Gujarat at the six-day National Integration Camp (NIC) held at UEM Jaipur from 12 to 18 November. The Gujarat team secured third place and won a bronze medal for its Nasha Mukti Nukkad Natak, a street play promoting awareness about drug addiction.",
+      "type": 0,
+      "Dept": "",
+      "DeptID": 0,
+      "CommitteId": 3,
+      "Keywords": "NSS",
+      "Year": 2026
+    },
+    {
       "ID": 2602,
       "Title": "NPTEL Belivers of GEC Patan",
       "Image": "/images/Achievements/2602.png",
@@ -70,7 +122,7 @@
     },
     {
       "ID": 2515,
-      "Title": "Dr. Hiteshf N. Panchal Listed Among Top 2% Scientists Worldwide (2025)",
+      "Title": "Dr. Hitesh N. Panchal Listed Among Top 2% Scientists Worldwide (2025)",
       "Image": "/images/Achievements/2515.jpeg",
       "Date": "2025",
       "Description": "The Computer Science & Engineering Department, Government Engineering College Patan, proudly announces that Dr. Hitesh N. Panchal, faculty member, has been recognized among the Top 2% Scientists worldwide for the year 2025, as per the Stanford–Elsevier Top 2% Scientists List (Single Year Data). Dr. Panchal has achieved a global rank of 4306 in the Main Field of Enabling & Strategic Technologies and Sub-field: Energy, with an H-index of 31. This prestigious global recognition is based on standardized, verified data published by Elsevier in collaboration with Stanford University, acknowledging researchers with significant scholarly impact and citation excellence. This achievement reflects Dr. Panchal’s sustained contribution to high-quality research and brings distinction to the Department of Computer Science & Engineering and Government Engineering College Patan. The institute congratulates Dr. Panchal on this notable accomplishment and wishes him continued success in his academic and research endeavors.",
